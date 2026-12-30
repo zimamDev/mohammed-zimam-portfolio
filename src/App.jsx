@@ -46,7 +46,7 @@ function App() {
           <div className="hero-buttons">
             <a href="#projects" className="btn-primary">View My Work</a>
             <a href="#contact" className="btn-outline">Contact Me</a>
-            <a href="/resume.pdf" download="Mohammed_Zimam_CV.pdf" className="btn-outline">
+            <a href="/CV.pdf" download="Mohammed_Zimam_CV.pdf" className="btn-outline">
               Download CV
             </a>
           </div>
